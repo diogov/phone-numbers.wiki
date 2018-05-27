@@ -1,7 +1,7 @@
 # Phone-numbers API
 
 ## GET /phone/number
-###List all phone numbers
+### List all phone numbers
 
 **Example**:
 
