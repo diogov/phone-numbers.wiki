@@ -7,6 +7,7 @@
 * execute: mvn clean compile assembly:single
 * execute: java -jar target/phone-numbers-1.0-SNAPSHOT-jar-with-dependencies.jar
 
+## Documentation
 
 ### GET /phone/number  
 **List all phone numbers**
