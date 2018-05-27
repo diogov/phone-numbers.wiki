@@ -1,15 +1,16 @@
 # Phone-numbers API
 
-## GET /phone/number
-### List all phone numbers
+### GET /phone/number  
+**List all phone numbers**
 
-**Example**:
+**Resourse url**  
+http://localhost:4567/phone/number
 
-_Request_
 
-URL: http://localhost:4567/phone/number
+**Example Request**  
+GET http://localhost:4567/phone/number
 
-Response
+**Example Response**  
 ```json
 [{
         number: "0812222111310",
@@ -43,3 +44,6 @@ Response
     }
 ]
 ```
+
+
+
