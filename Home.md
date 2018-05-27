@@ -74,5 +74,23 @@ GET http://localhost:4567/phone/number/1
 ```
 ---
 
+### PUT /phone/number/activate
+**List phone numbers from customer**
 
+**Resourse url**  
+http://localhost:4567/phone/number/activate
 
+**Example Request**  
+PUT http://localhost:4567/phone/number/activate
+```json
+{
+	"number" : "08121323221312"
+}
+```
+
+**Example Response**  
+```json
+{
+    "message" : "Phone number activated successfully!"
+}
+```
