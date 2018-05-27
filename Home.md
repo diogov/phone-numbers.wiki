@@ -4,7 +4,9 @@ GET /phone/number
 List all phone numbers
 
 **Example**:
+
 _Request_
+
 URL: http://localhost:4567/phone/number
 
 Response
